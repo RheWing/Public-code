@@ -1,0 +1,7 @@
+build/
+*.out
+*.exe
+input.txt
+output.txt
+*.INP
+*.OUT
