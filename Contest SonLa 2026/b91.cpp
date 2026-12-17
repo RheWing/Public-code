@@ -6,4 +6,13 @@ using namespace std;
 #define MASK(i) (1LL << (i))
 #define FAST_IO ios::sync_with_stdio(0); cin.tie(0);
 #define FILE_IO freopen(task".INP","r",stdin); freopen(task".OUT","w",stdout);
-#define task ""
+#define task "taskname"
+
+int main() {
+    FAST_IO
+    //FILE_IO
+
+
+
+    return 0;
+}
